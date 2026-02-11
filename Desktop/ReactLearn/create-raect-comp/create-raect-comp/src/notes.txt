@@ -1,0 +1,249 @@
+what is react?
+
+1. js library to build dynamic and interactive user interfaces
+2. developed at facebook in 2011
+3. currently most widely used js library for front-end developement
+4. used to create single page application (SPA) 
+                    (not whole page reload)
+
+
+Working of DOM (Document Object Model)
+
+1. Browser takes HTML and create DOM
+2. JS helps us modify DOM based on user actions or events
+3. in big applications, working with DOM becomes complicated
+
+
+Problems with JS
+
+1. React has a simpler mental model
+2. JS is cumbersome 
+3. JS is Error-prone
+4. JS is Hard to maintain
+
+
+Working of React
+
+1. No need to worry about querying and updating DOM
+2. React craetes a web page with small and reusable components
+3. React will take care of creating and updating DOM element 
+4. IT saves a lot of time, cheezein aasan hai, pahele se likhi hai
+
+
+JS Vs React
+
+1. JS is imperative: you define steps to reach you desire state
+2. React is Declarative: You define the target UI state and then react figures out to reach that state
+
+
+Introduction to components
+
+components help us write reusable, modular and better organized
+React application is a tree of components with app 
+component as the root bringing everything together 
+
+
+what is IDE 
+
+1. IDE stands for integrated developement environment 
+2. software suite that consolidates basic tools required for software developement
+3. central hub for coding, finding problems, and testing.
+4. designed to improve developer efficiency
+
+
+what is IDE
+
+1. IDE stands for integrated development environment
+2. software suite that consolidates basic tools required for software development 
+3. central hub for coding, finding problems, and testing
+4. designed to improve developer efficiency
+
+
+Need of IDE
+1. Streamlines development.
+2. Increases productivity.
+3. simplifies complex tasks
+4. offers a unified workplace
+5. IDE features
+   1. code autocomplete
+   2. syntax highlighting
+   3. version control
+   4. error checking
+
+
+create a react app
+
+1. official tool is CRA(create react APP)
+2. Vite is a modern tool to create react project 
+3. vite produces quick and small bundle size 
+4. vite: use npm run dev to launch dev server
+5. use npm start for CRA
+
+
+File Extensions
+
+.JS
+1. stands for javascript
+2. contains regular js code
+3. used for general logic and components
+
+.JSX
+1. stands for javascript XML
+2. combines javascript with HTML-like tags
+3. makes it easier to design UI components
+
+
+Class Vs Function components
+
+class components
+1. stateful: can manage state
+2. lifecycle: access to lifecycle methods
+3. verbose: more boilerplate code
+4. not preferred anymore
+
+functional components
+1. initially stateless
+2. can use hooks for state and effects 
+3. simpler and more concise
+4. more popular 
+
+ 
+ What is JSX
+
+ 1. definition: JSX determines how the UI will look whenever the component is used
+ 2. Not HTML: through it resembles HTML youre actually writing jsx which stands for javascript XML
+ 3. conversion: JSX gets coverted to regular javascript
+ 4. Babeljs.io/repl is a tool that allows you to see how JSX is transformed into javascript 
+
+
+ 3 ways to define component
+
+
+Other important points
+
+1. Naming: Must be capitalized; lowercase for default HTML
+2. HTML: unlike vanilla JS where you cant directly write HTML-like syntax using JSX 
+3. CSS: in React, CSS can be directly imported into compenent files, allowing for modular and component-specific styling
+
+
+Dynamic Components 
+
+1. Dynamic content: JSX allows the creation of dynamic and interactive UI Components
+2. javascript expressions: uisng {} we are embed any JSX. this includes variables, function calls, and more.
+
+ 
+
+
+
+
+
+i identity 
+Rule to Remember
+
+❌ Component A should not render Component B
+AND
+❌ Component B should not render Component A
+
+That creates a circular dependency.
+
+Exactly ✅ — you understood it correctly.
+
+You can do:
+
+App
+ └── Hi
+      └── KgButton
+
+
+OR
+
+App
+ └── KgButton
+      └── Hi
+
+
+But you cannot do this:
+
+Hi
+ └── KgButton
+      └── Hi
+           └── KgButton
+                └── Hi
+                     ...
+
+
+That becomes an infinite loop ♾ and React crashes → blank screen.
+
+Simple Rule to Remember
+
+👉 A component can call another component.
+👉 But they should not call each other back and forth.
+
+That’s called a circular dependency / recursive rendering.
+
+Quick Real-Life Example
+
+Allowed:
+
+function Parent() {
+  return <Child />;
+}
+
+
+Not allowed:
+
+function Parent() {
+  return <Child />;
+}
+
+function Child() {
+  return <Parent />; // ❌ infinite loop
+}
+
+
+
+in this i did i put hi inside the kg then kg inside the hi means export the kg component inside the hi and also hi component inside the kg which we cannot do 
+
+</ i identify 
+
+
+
+
+Dynamic Components 
+
+1. Dynamic content: JSX allows the creation of dynamic and interactive UI Components
+2. javascript expressions: uisng {} we are embed any JSX. this includes variables, function calls, and more.
+
+
+Resuable Components 
+
+1. Modularity: components are modular, allowing for easy reuse across different parts of an application.
+2. consistency: reusing components ensures UI consistency and reduces the chance of discrepancies
+3. Efficiency: reduces development time and effort by avoiding duplication of code 
+4. Maintainability: changes made to a reused component reflect everywhere its used, simplifying updates and bug fixes 
+
+
+Summary
+Creating react componets 
+10. file extensions 
+11. class vs function components 
+12. what is jsx?
+13. exporting compenent
+14. other important points 
+15. dynamic components 
+16. Resuable compenents
+
+
+17. Including Bootstrap
+
+1. Responsive: Mobile-first design for all device sizes
+2. Components: Pre-style elements like buttons and navbars
+3. customizable: modify default styles as needed
+4. cross-browser: consistent look across browsers
+5. open-source: free with community support 
+
+1. install
+npm i bootstarp@5.3.2
+
+2. import
+import "bootstrap/dist/css/bootstrap.min.css";
